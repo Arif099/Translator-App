@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+input::placeholder {
+  font-size: 13px;
+}
+
+select {
+  font-size: 16px;
+  width: 100px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+#translateButton {
+  background-color: #7b5c8a;
+  color: white;
+  padding: 15px;
+  width: 270px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 10px;
+}
